@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input{
+            margin: 10px;
+        }
+        select{
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <legend>
+            <h1 border="2px"><mark>Registration Form</mark></h1>
+        </legend>
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" required>
+        <br>
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" required>
+        <br>
+        <label for="gender">Gender</label>
+        <input type="radio" name="gender" value="male" id="male" required> Male
+        <input type="radio" name="gender" value="female" id="female" required> Female
+        <br>
+        <label for="skills">Skills</label>
+        <input type="checkbox" name="skills" value="html" id="html"> HTML
+        <input type="checkbox" name="skills" value="css" id="css"> CSS
+        <input type="checkbox" name="skills" value="javascript" id="javascript"> JavaScript
+        <br>
+        <label for="contactno">Contact No.</label>
+        <input type="contactno" name="contactno" id="contactno" required minlength="10" maxlength="10">
+        <br>
+        <label for="document">Document</label>
+        <input type="file" name="document" id="document" accept=".png , .pdf, .docx, .doc, .mp3, .mp4">
+        <br>
+        <label for="dto">DTO</label>
+        <input type="date" name="dto" id="dto" min="2026-04-01" max="2026-04-30">
+        <br>
+        <label for="country">Country</label>
+        <select name="country" id="country" required>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+        </select>
+        <br>
+        <label for="location">Location</label>
+        <select name="location" id="location" required>
+            <optgroup label="delhi">
+                <option value="option1">Option 1</option>
+                <option value="option2">Option 2</option>
+                <option value="option3">Option 3</option>
+            </optgroup>
+            <optgroup label="mumbai">
+                <option value="option1">Option 1</option>
+                <option value="option2">Option 2</option>
+                <option value="option3">Option 3</option>
+            </optgroup>
+        </select>
+        <br>
+        <br>
+        <details>
+            <summary>Upcomming add-ons in future</summary>
+            <p>Nuclear Missile</p>
+            <p>Death Ray</p>
+            <p>Time Machine</p>
+            <p>Portal Gun</p>
+        </details>
+        <br>
+        <label for="exp">Exp</label>
+        <input type="range" name="exp" id="exp" min="0" max="20" step="2">
+        <br>
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password" required>
+        <br>
+        <label for="time">Time</label>
+        <input type="time" name="time" id="time" min="09:00" max="18:00">
+        <br>
+        <label for="color">Color</label>
+        <input type="color" name="color" id="color">
+        <br>
+        <label for="address">Address</label>
+        <textarea name="address" id="address"></textarea>
+        <br>
+        <label for="fees">Fees</label>
+        <input type="number" name="fees" id="fees">
+        <br>
+        <label for="btn">Submit</label>
+        <input type="submit" name="btn" id="btn">
+        <label for="reset">Reset</label>
+        <input type="reset" name="reset" id="reset">
+        <!-- <button>Submit</button> -->
+    </form>
+</body>
+</html>
